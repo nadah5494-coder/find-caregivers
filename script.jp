@@ -1,0 +1,52 @@
+// Tabs Active
+let tabs = document.querySelectorAll(".tab");
+
+tabs.forEach(tab => {
+    tab.addEventListener("click", () => {
+        tabs.forEach(t => t.classList.remove("active"));
+        tab.classList.add("active");
+    });
+});
+
+
+// Upload image 1
+document.getElementById("file1").addEventListener("change", function(){
+    let file = this.files[0];
+    if(file){
+        let img = document.getElementById("img1");
+        img.src = URL.createObjectURL(file);
+        img.style.display = "block";
+    }
+});
+
+// Upload image 2
+document.getElementById("file2").addEventListener("change", function(){
+    let file = this.files[0];
+    if(file){
+        let img = document.getElementById("img2");
+        img.src = URL.createObjectURL(file);
+        img.style.display = "block";
+    }
+});
+
+
+// Book active + shake
+let buttons = document.querySelectorAll(".book-btn");
+
+buttons.forEach(btn => {
+    btn.addEventListener("click", () => {
+
+        buttons.forEach(b => b.classList.remove("active"));
+
+        btn.classList.add("active");
+
+        document.body.classList.add("shake");
+
+        setTimeout(() => {
+            document.body.classList.remove("shake");
+        }, 400);
+
+        alert("Booked Successfully 🎉");
+    });
+});
+}

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>All Age Care</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- Navbar -->
+<div class="navbar">
+    <div class="logo">💜 All Age Care</div>
+
+    <div class="tabs">
+        <a class="tab active">Home</a>
+        <a class="tab">About As</a>
+        <a class="tab">Contact As</a>
+    </div>
+</div>
+
+<h2>Available Caregivers</h2>
+
+<!-- Card 1 -->
+<div class="card">
+    <div class="upload-box" onclick="document.getElementById('file1').click()">
+        <span>Add photo</span>
+        <img id="img1">
+    </div>
+    <input type="file" id="file1" hidden>
+
+    <div class="info">
+        <p>Name : <span contenteditable="true"></span></p>
+        <p>Price/hour : <span contenteditable="true"></span></p>
+    </div>
+
+    <button class="book-btn">Book</button>
+</div>
+
+<!-- Card 2 -->
+<div class="card">
+    <div class="upload-box" onclick="document.getElementById('file2').click()">
+        <span>Add photo</span>
+        <img id="img2">
+    </div>
+    <input type="file" id="file2" hidden>
+
+    <div class="info">
+        <p>Name : <span contenteditable="true"></span></p>
+        <p>Price/hour : <span contenteditable="true"></span></p>
+    </div>
+
+    <button class="book-btn">Book</button>
+</div>
+
+<!-- Explore -->
+<div class="explore">
+    <h3>Explore</h3>
+    <p>Find caregivers</p>
+    <p>About As</p>
+    <p>Contact Us</p>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

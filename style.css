@@ -1,0 +1,106 @@
+body{
+    font-family: Arial, sans-serif;
+    margin:0;
+    background:#fff;
+}
+
+/* Navbar */
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    padding:15px 40px;
+    align-items:center;
+}
+
+.logo{
+    font-weight:bold;
+    color:#7d3c98;
+}
+
+.tabs a{
+    margin:0 10px;
+    text-decoration:none;
+    color:gray;
+    cursor:pointer;
+}
+
+.tabs a.active{
+    color:#7d3c98;
+    font-weight:bold;
+}
+
+/* Title */
+h2{
+    margin:20px 40px;
+}
+
+/* Card */
+.card{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    background:#faf0f5;
+    margin:20px 40px;
+    padding:20px;
+    border-radius:12px;
+}
+
+/* Upload */
+.upload-box{
+    width:100px;
+    height:100px;
+    border:2px dashed #999;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    cursor:pointer;
+    border-radius:8px;
+    overflow:hidden;
+    background:#fff;
+}
+
+.upload-box img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    display:none;
+}
+
+.info{
+    flex:1;
+    margin-left:20px;
+}
+
+.info p{
+    margin:10px 0;
+}
+
+/* Editable text */
+[contenteditable="true"]{
+    border-bottom:1px dashed #999;
+    padding:2px;
+    outline:none;
+}
+
+/* Book button */
+.book-btn{
+    background:#7d3c98;
+    color:#fff;
+    border:none;
+    padding:10px 20px;
+    border-radius:20px;
+    cursor:pointer;
+}
+
+.book-btn.active{
+    background:#4a1f5c;
+    transform: scale(1.05);
+}
+
+/* Explore */
+.explore{
+    background:#faf0f5;
+    margin:20px 40px;
+    padding:20px;
+    border-radius:12px;
+}
